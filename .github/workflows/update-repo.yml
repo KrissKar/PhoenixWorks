@@ -1,0 +1,44 @@
+name: Update repo.json
+
+# When a release is published, point repo.json at its zip.
+# Tag the release <Plugin>-v<version> (FineMotion-v0.1.0) and attach latest.zip.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Find the zip
+        id: zip
+        env:
+          ASSETS: ${{ toJson(github.event.release.assets) }}
+        run: |
+          url=$(echo "$ASSETS" | jq -r '[.[] | select(.name | endswith(".zip"))][0].browser_download_url // empty')
+          if [ -z "$url" ]; then echo "The release has no .zip asset"; exit 1; fi
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Update repo.json
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          ZIP_URL: ${{ steps.zip.outputs.url }}
+          PRERELEASE: ${{ github.event.release.prerelease }}
+        run: python3 .github/scripts/update_repo.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repo.json
+          git diff --cached --quiet && exit 0
+          git commit -m "repo.json: ${{ github.event.release.tag_name }}"
+          git push
