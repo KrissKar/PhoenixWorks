@@ -33,7 +33,7 @@
     "Name": "FineMotion",
     "InternalName": "FineMotion",
     "AssemblyVersion": "0.1.0.0",
-    "TestingAssemblyVersion": "0.1.0.0",
+    "TestingAssemblyVersion": "0.1.1.0",
     "Description": "Beta. Gives your character's skirts and dresses physics: they swing as you walk, trail behind when you turn and drape over a raised leg instead of clipping through it. Leg IK plants your feet on steps, slopes and ledges, and weapons and other attached items follow the body. Runs on your own character and costs about a millisecond per frame.",
     "Punchline": "Skirts that swing and drape with physics, and feet that stand on the ground.",
     "ApplicableVersion": "any",
@@ -49,10 +49,10 @@
     "TestingDalamudApiLevel": 15,
     "DownloadLinkInstall": "https://github.com/KrissKar/PhoenixWorks/releases/download/FineMotion-v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KrissKar/PhoenixWorks/releases/download/FineMotion-v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/KrissKar/PhoenixWorks/releases/download/FineMotion-v0.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/KrissKar/PhoenixWorks/releases/download/FineMotion-v0.1.1/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1797615435
+    "LastUpdate": 1797626649
   }
 ]
