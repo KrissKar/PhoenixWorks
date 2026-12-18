@@ -24,7 +24,7 @@
   {
     "Author": "KrissKar",
     "Name": "FineMotion",
-    "InternalName": "ClothPhysics",
+    "InternalName": "FineMotion",
     "AssemblyVersion": "0.1.0.0",
     "TestingAssemblyVersion": "0.1.0.0",
     "Description": "Beta. Gives your character's skirts and dresses physics: they swing as you walk, trail behind when you turn and drape over a raised leg instead of clipping through it. Leg IK plants your feet on steps, slopes and ledges, and weapons and other attached items follow the body. Runs on your own character and costs about a millisecond per frame.",
