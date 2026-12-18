@@ -1,6 +1,7 @@
 name: Update repo.json
 
-# When a release is published, point repo.json at its zip.
+# When a release is published, point repo.json at its zip, then delete that plugin's older
+# releases (and their tags), keeping the newest three.
 # Tag the release <Plugin>-v<version> (FineMotion-v0.1.0) and attach latest.zip.
 
 on:
@@ -42,3 +43,19 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "repo.json: ${{ github.event.release.tag_name }}"
           git push
+
+      - name: Keep the newest three releases of this plugin
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          plugin="${TAG%-v*}"
+          gh release list --repo "${{ github.repository }}" --limit 500 --json tagName,createdAt,isDraft \
+            | jq -r --arg p "$plugin" '
+                [.[] | select(.isDraft | not)
+                     | select(.tagName | startswith($p + "-v"))]
+                | sort_by(.createdAt) | reverse | .[3:] | .[].tagName' \
+            | while read -r old; do
+                echo "Deleting $old"
+                gh release delete "$old" --repo "${{ github.repository }}" --yes --cleanup-tag
+              done
