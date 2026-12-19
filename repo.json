@@ -4,7 +4,7 @@
     "Name": "Furigana Reader",
     "InternalName": "FuriganaReader",
     "AssemblyVersion": "0.9.2.0",
-    "TestingAssemblyVersion": "0.9.2.0",
+    "TestingAssemblyVersion": "0.9.3.0",
     "Description": "Draws furigana (hiragana readings) over the kanji in the game's Japanese interface, matched to the text's position, size and colour: windows, tooltips, quest text, cast bars and nameplates. Hover a word to see its English meaning. Includes a JLPT kanji list (N5 to N1) with readings, meanings and example sentences: mark the kanji you know and their furigana disappear, so the help fades as you learn. Made for playing the game in Japanese.",
     "Punchline": "Furigana over the game's Japanese text, word meanings on hover, and a JLPT kanji list.",
     "ApplicableVersion": "any",
@@ -22,11 +22,11 @@
     "IconUrl": "https://raw.githubusercontent.com/KrissKar/FuriganaReader/master/FuriganaReader/images/icon.png",
     "DownloadLinkInstall": "https://github.com/KrissKar/PhoenixWorks/releases/download/FuriganaReader-v0.9.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KrissKar/PhoenixWorks/releases/download/FuriganaReader-v0.9.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/KrissKar/PhoenixWorks/releases/download/FuriganaReader-v0.9.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/KrissKar/PhoenixWorks/releases/download/FuriganaReader-v0.9.3/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1797630873
+    "LastUpdate": 1797666055
   },
   {
     "Author": "KrissKar",
