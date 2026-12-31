@@ -3,8 +3,8 @@
     "Author": "KrissKar",
     "Name": "Mirage Atelier",
     "InternalName": "MirageAtelier",
-    "AssemblyVersion": "0.1.0.0",
-    "TestingAssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
+    "TestingAssemblyVersion": "0.1.1.0",
     "Description": "A more visual approach to the Glamourer plugin with a native Glamour plate twist!\nMix and match various clothing pieces the game offers and save them to use them later.\nCreate various characters with ease to mix and match with the various outfits you have created.\nApply characters and clothing to nearby players, friends and teammates.",
     "Punchline": "Your very own glamour atelier",
     "ApplicableVersion": "any",
@@ -30,13 +30,13 @@
       "https://raw.githubusercontent.com/KrissKar/MirageAtelier/master/MirageAtelier/images/image4.png",
       "https://raw.githubusercontent.com/KrissKar/MirageAtelier/master/MirageAtelier/images/image5.png"
     ],
-    "DownloadLinkInstall": "https://github.com/KrissKar/PhoenixWorks/releases/download/MirageAtelier-v0.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/KrissKar/PhoenixWorks/releases/download/MirageAtelier-v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/KrissKar/PhoenixWorks/releases/download/MirageAtelier-v0.1.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/KrissKar/PhoenixWorks/releases/download/MirageAtelier-v0.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/KrissKar/PhoenixWorks/releases/download/MirageAtelier-v0.1.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/KrissKar/PhoenixWorks/releases/download/MirageAtelier-v0.1.1/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1798719539
+    "LastUpdate": 1798730547
   },
   {
     "Author": "KrissKar",
